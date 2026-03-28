@@ -1,0 +1,8 @@
+{
+  "name": "Nexus Portfolio - Modern AI-Enhanced Showcase",
+  "description": "A high-end, responsive professional portfolio featuring glassmorphism, smooth animations, and an integrated Gemini AI assistant to help visitors explore skills and experience.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
